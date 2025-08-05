@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Your Admin Account Created</title>
+    <!-- Bootstrap CSS via CDN -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 30px;
+        }
+
+        .card {
+            max-width: 600px;
+            margin: 0 auto;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        .card-body {
+            padding: 30px;
+        }
+
+        .footer {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #6c757d;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <h2 class="text-primary">Hello {{ full_name }},</h2>
+            <p>Your admin account has been successfully created.</p>
+            <hr>
+            <p><strong>Email:</strong> {{ email }}</p>
+            <p><strong>Password:</strong> {{ password }}</p>
+            <div class="alert alert-warning" role="alert">
+                Please log in and change your password after the first login.
+            </div>
+            <p class="footer">
+                Thank you,<br>
+                <strong>Boat Management Team</strong>
+            </p>
+        </div>
+    </div>
+
+</body>
+
+</html>

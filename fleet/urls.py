@@ -1,0 +1,43 @@
+from django.urls import path
+from .views import *
+from django.conf.urls.static import static
+urlpatterns = [
+    path('login', LoginView.as_view(), name='login'),
+    path('users', UserView.as_view(), name='user'),
+    path('users/<int:user_id>', UserUpdateView.as_view()),
+    path('users/list',UserListView.as_view()),
+    # path('login', LoginUserView.as_view(), name='login'),
+    # path('users', UserListCreateView.as_view(), name='user-list-create'),
+    # path('users/<int:pk>', UserDetailView.as_view(), name='user-detail'),
+    path('boats', BoatListCreateView.as_view(), name='boat-list-create'),
+    path('boats/<int:pk>', BoatDetailView.as_view(), name='boat-detail'),
+    path('service-logs', ServiceLogListCreateView.as_view(), name='service-log-list-create'),
+    path('service-logs/<int:pk>', ServiceLogDetailView.as_view(), name='service-log-detail'),
+    path('repair-jobs', RepairJobListCreateView.as_view(), name='repair-job-list-create'),
+    path('repair-jobs/<int:pk>', RepairJobDetailView.as_view(), name='repair-job-detail'),
+    path('notifications', NotificationListCreateView.as_view(), name='notification-list-create'),
+    path('notifications/<int:pk>', NotificationDetailView.as_view(), name='notification-detail'),
+    path('notifications/check-due', CheckDueNotificationsView.as_view(), name='check-due-notifications'),
+    path('mechanical-systems', MechanicalSystemView.as_view()),          
+    path('mechanical-systems/<int:pk>', MechanicalSystemView.as_view()),
+    path('maintenance-records', MaintenanceRecordView.as_view()),
+    path('maintenance-records/<int:boatId>', MaintenanceRecordView.as_view()),
+    path('check-list', CheckListView.as_view(), name='check-list'),
+    path('check-list/<int:pk>', CheckListView.as_view(), name='check-list-detail'),
+    path('notes', NoteView.as_view()),          
+    path('notes/<int:pk>', NoteView.as_view()),
+    path('contacts', ContactView.as_view()),          
+    path('contacts/<int:pk>', ContactView.as_view()),
+    path('documents', BoatDocumentView.as_view()),
+    path('documents/<int:pk>', BoatDocumentView.as_view()),
+    path('upload-photo',BoatPhotoView.as_view()),
+    path('upload-photo/<int:pk>',BoatPhotoView.as_view()),
+    path('boat-inventory', BoatInventoryView.as_view()),
+    path('boat-inventory/<int:pk>', BoatInventoryView.as_view()),
+    path('admin-dashboard', AdminDashboardView.as_view(), name='admin-dashboard'),
+    path('crew-members', CrewMemberView.as_view()),
+    path('crew-members/<int:pk>', CrewMemberView.as_view()),
+     path('metrics', MonitoringMetricView.as_view(), name='metrics'),                     # GET (all) or POST (create)
+    path('metrics/<int:pk>', MonitoringMetricView.as_view(), name='metric-detail'),
+
+]

@@ -1,0 +1,86 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+
+# Django specific
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+db.sqlite3
+db.sqlite3-journal
+
+# Django migrations
+**/migrations/
+!*/migrations/__init__.py
+
+# Media and static files (optional)
+media/
+staticfiles/
+static/
+
+# Secret files
+.env
+.env.*  # If using multiple env files like .env.dev, .env.prod
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Testing
+htmlcov/
+.coverage
+coverage.xml
+*.cover
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# Pytest
+.cache/
+
+# PyCharm
+.idea/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Celery beat schedule file
+celerybeat-schedule
+
+# Local database or backup files
+*.sqlite3
+*.bak
+*.backup
+
+# Docker (if using)
+*.pid
+*.tar
+docker-compose.override.yml
